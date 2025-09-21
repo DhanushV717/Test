@@ -206,6 +206,7 @@ while true; do
     9) filter_by_tag ;;
     'e') export_tasks ;;
     'i') import_tasks ;;
+    'f') full_screen ;;
     'x') echo -e "${GREEN}Goodbye!${NC}"; exit ;;
     *) echo -e "${RED}Invalid option! Please try again.${NC}" ;;
   esac
